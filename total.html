@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang='zh-CN'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>东莞区域 · 双十二整周个人销售总榜</title><style>
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;background:#05060f;font-family:-apple-system,PingFang SC,Microsoft YaHei,sans-serif;display:flex;justify-content:center;}
+.page{position:relative;width:900px;max-width:100%;overflow:hidden;padding:0 0 22px;
+ background:radial-gradient(900px 520px at 50% -8%,#4a2f00 0%,rgba(74,47,0,0) 62%),
+ radial-gradient(700px 420px at 8% 12%,rgba(255,60,60,.20) 0%,rgba(255,60,60,0) 60%),
+ radial-gradient(700px 420px at 92% 16%,rgba(255,90,0,.16) 0%,rgba(255,90,0,0) 60%),
+ linear-gradient(180deg,#16102a 0%,#0c0a1c 38%,#080711 100%);
+ box-shadow:0 18px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,215,120,.22);}
+body.plain{background:#fff;padding:0;} body.plain .page{box-shadow:none;border-radius:0;}
+header{position:relative;text-align:center;padding:30px 28px 18px;border-bottom:1px solid rgba(255,215,120,.22);}
+h1{margin:0;font-size:30px;font-weight:900;line-height:1.3;
+ background:linear-gradient(180deg,#fffdf3 0%,#ffe9a0 42%,#ffb61e 78%,#ffd75e 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 10px rgba(255,170,40,.55));}
+.sub{margin:10px 0 0;font-size:14px;color:#f6dca8;letter-spacing:.5px;}
+.podium{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 28px 4px;}
+.podium .rk{padding:20px 8px 16px;}
+.rk{position:relative;text-align:center;padding:12px 6px;border-radius:12px;
+ background:linear-gradient(180deg,rgba(255,206,84,.16),rgba(255,206,84,.03));
+ border:1px solid rgba(255,215,120,.28);box-shadow:0 4px 14px rgba(0,0,0,.35);}
+.rk.pod{background:linear-gradient(180deg,rgba(255,206,84,.30),rgba(255,206,84,.07));border:1px solid rgba(255,215,120,.6);box-shadow:0 0 24px rgba(255,180,60,.25) inset,0 6px 18px rgba(0,0,0,.4);}
+.medal{display:inline-block;padding:3px 14px;border-radius:16px;font-size:13px;font-weight:900;letter-spacing:1px;box-shadow:0 0 12px rgba(255,180,40,.35);}
+.nm{margin-top:8px;font-size:24px;font-weight:900;letter-spacing:2px;text-shadow:0 0 16px rgba(255,205,90,.6);}
+.podium .nm{font-size:27px;}
+.cnt{margin-top:4px;font-size:15px;font-weight:900;color:#ffcf5c;}
+.st{margin-top:4px;font-size:11.5px;font-weight:700;color:#e8cf9f;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:14px 28px 0;}
+.grid .rk{padding:10px 4px 9px;}
+.grid .nm{font-size:18px;}
+.grid .medal{font-size:11px;padding:2px 9px;}
+.grid .cnt{font-size:13px;}
+.foot{position:relative;margin:20px 28px 0;padding:14px 16px;border-radius:12px;text-align:center;
+ font-size:16px;font-weight:900;letter-spacing:1px;color:#3a2200;
+ background:linear-gradient(90deg,#ffcf5c,#ff9d00 50%,#ffcf5c);box-shadow:0 0 26px rgba(255,170,40,.55),0 6px 20px rgba(0,0,0,.45);}
+.tip{position:relative;margin:12px 28px 0;font-size:12px;color:#8b93ab;text-align:center;}
+</style></head><body class="plain">
+<div class="page">
+  <header>
+    <h1>东莞区域 · 双十二整周个人销售总榜</h1>
+    <p class="sub">12.7—12.13 累计个人销售台数排名 ｜ 80 人上榜 · 全周 232 台</p>
+    <p class="sub">排名不分先后并列同名次 · 名单由各店店长提供</p>
+  </header>
+  <div class="podium">
+      <div class="rk pod">
+        <div class="medal" style="background:#ffd76a;color:#3a2200">冠军</div>
+        <div class="nm" style="color:#fff6d8">梁浩南</div>
+        <div class="cnt">11台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk pod">
+        <div class="medal" style="background:#ffd76a;color:#3a2200">冠军</div>
+        <div class="nm" style="color:#fff6d8">阮小平</div>
+        <div class="cnt">11台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk pod">
+        <div class="medal" style="background:#cdd8e6;color:#3a2200">亚军</div>
+        <div class="nm" style="color:#f2f6fb">钟炜彬</div>
+        <div class="cnt">10台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+  </div>
+  <div class="grid">
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.4</div>
+        <div class="nm" style="color:#ffe6b0">陈　峰</div>
+        <div class="cnt">7台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.5</div>
+        <div class="nm" style="color:#ffe6b0">张艺科</div>
+        <div class="cnt">6台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.6</div>
+        <div class="nm" style="color:#ffe6b0">钱真真</div>
+        <div class="cnt">6台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.7</div>
+        <div class="nm" style="color:#ffe6b0">刘　燕</div>
+        <div class="cnt">5台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.8</div>
+        <div class="nm" style="color:#ffe6b0">张建顺</div>
+        <div class="cnt">5台</div>
+        <div class="st">企石店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.9</div>
+        <div class="nm" style="color:#ffe6b0">梁柱辉</div>
+        <div class="cnt">5台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.10</div>
+        <div class="nm" style="color:#ffe6b0">梁荣健</div>
+        <div class="cnt">5台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.11</div>
+        <div class="nm" style="color:#ffe6b0">费　凡</div>
+        <div class="cnt">5台</div>
+        <div class="st">石排大道店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.12</div>
+        <div class="nm" style="color:#ffe6b0">阮先凤</div>
+        <div class="cnt">5台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.13</div>
+        <div class="nm" style="color:#ffe6b0">刘　浩</div>
+        <div class="cnt">4台</div>
+        <div class="st">企石店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.14</div>
+        <div class="nm" style="color:#ffe6b0">周　乐</div>
+        <div class="cnt">4台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.15</div>
+        <div class="nm" style="color:#ffe6b0">廖成达</div>
+        <div class="cnt">4台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.16</div>
+        <div class="nm" style="color:#ffe6b0">张少劲</div>
+        <div class="cnt">4台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.17</div>
+        <div class="nm" style="color:#ffe6b0">彭月林</div>
+        <div class="cnt">4台</div>
+        <div class="st">松山湖店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.18</div>
+        <div class="nm" style="color:#ffe6b0">王文杰</div>
+        <div class="cnt">4台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.19</div>
+        <div class="nm" style="color:#ffe6b0">管浩天</div>
+        <div class="cnt">4台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.20</div>
+        <div class="nm" style="color:#ffe6b0">胡佳媚</div>
+        <div class="cnt">4台</div>
+        <div class="st">东城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.21</div>
+        <div class="nm" style="color:#ffe6b0">郑广沛</div>
+        <div class="cnt">4台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.22</div>
+        <div class="nm" style="color:#ffe6b0">钟彩琳</div>
+        <div class="cnt">4台</div>
+        <div class="st">石排大道店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.23</div>
+        <div class="nm" style="color:#ffe6b0">陈依琪</div>
+        <div class="cnt">4台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.24</div>
+        <div class="nm" style="color:#ffe6b0">陈树伟</div>
+        <div class="cnt">4台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.25</div>
+        <div class="nm" style="color:#ffe6b0">万松松</div>
+        <div class="cnt">3台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.26</div>
+        <div class="nm" style="color:#ffe6b0">余文希</div>
+        <div class="cnt">3台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.27</div>
+        <div class="nm" style="color:#ffe6b0">周　晨</div>
+        <div class="cnt">3台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.28</div>
+        <div class="nm" style="color:#ffe6b0">周洺健</div>
+        <div class="cnt">3台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.29</div>
+        <div class="nm" style="color:#ffe6b0">徐壮壮</div>
+        <div class="cnt">3台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.30</div>
+        <div class="nm" style="color:#ffe6b0">王晓琴</div>
+        <div class="cnt">3台</div>
+        <div class="st">企石店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.31</div>
+        <div class="nm" style="color:#ffe6b0">蒋　政</div>
+        <div class="cnt">3台</div>
+        <div class="st">松山湖店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.32</div>
+        <div class="nm" style="color:#ffe6b0">覃春晓</div>
+        <div class="cnt">3台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.33</div>
+        <div class="nm" style="color:#ffe6b0">许　麒</div>
+        <div class="cnt">3台</div>
+        <div class="st">东城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.34</div>
+        <div class="nm" style="color:#ffe6b0">费　重</div>
+        <div class="cnt">3台</div>
+        <div class="st">石排大道店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.35</div>
+        <div class="nm" style="color:#ffe6b0">郑志广</div>
+        <div class="cnt">3台</div>
+        <div class="st">松山湖店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.36</div>
+        <div class="nm" style="color:#ffe6b0">阳中文</div>
+        <div class="cnt">3台</div>
+        <div class="st">大岭山镇店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.37</div>
+        <div class="nm" style="color:#ffe6b0">黄双辉</div>
+        <div class="cnt">3台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.38</div>
+        <div class="nm" style="color:#ffe6b0">黄文智</div>
+        <div class="cnt">3台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.39</div>
+        <div class="nm" style="color:#ffe6b0">余庚任</div>
+        <div class="cnt">2台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.40</div>
+        <div class="nm" style="color:#ffe6b0">冯　阳</div>
+        <div class="cnt">2台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.41</div>
+        <div class="nm" style="color:#ffe6b0">叶超敏</div>
+        <div class="cnt">2台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.42</div>
+        <div class="nm" style="color:#ffe6b0">尹志勇</div>
+        <div class="cnt">2台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.43</div>
+        <div class="nm" style="color:#ffe6b0">张梓贤</div>
+        <div class="cnt">2台</div>
+        <div class="st">松山湖店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.44</div>
+        <div class="nm" style="color:#ffe6b0">彭志勇</div>
+        <div class="cnt">2台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.45</div>
+        <div class="nm" style="color:#ffe6b0">徐亚辉</div>
+        <div class="cnt">2台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.46</div>
+        <div class="nm" style="color:#ffe6b0">徐晶晶</div>
+        <div class="cnt">2台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.47</div>
+        <div class="nm" style="color:#ffe6b0">明雨馨</div>
+        <div class="cnt">2台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.48</div>
+        <div class="nm" style="color:#ffe6b0">杜家乐</div>
+        <div class="cnt">2台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.49</div>
+        <div class="nm" style="color:#ffe6b0">杨　鹏</div>
+        <div class="cnt">2台</div>
+        <div class="st">东城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.50</div>
+        <div class="nm" style="color:#ffe6b0">植中胜</div>
+        <div class="cnt">2台</div>
+        <div class="st">东城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.51</div>
+        <div class="nm" style="color:#ffe6b0">王译仟</div>
+        <div class="cnt">2台</div>
+        <div class="st">大岭山镇店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.52</div>
+        <div class="nm" style="color:#ffe6b0">罗雄斌</div>
+        <div class="cnt">2台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.53</div>
+        <div class="nm" style="color:#ffe6b0">薛云博</div>
+        <div class="cnt">2台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.54</div>
+        <div class="nm" style="color:#ffe6b0">陈旭彬</div>
+        <div class="cnt">2台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.55</div>
+        <div class="nm" style="color:#ffe6b0">陈锦鹏</div>
+        <div class="cnt">2台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.56</div>
+        <div class="nm" style="color:#ffe6b0">麦爱英</div>
+        <div class="cnt">2台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.57</div>
+        <div class="nm" style="color:#ffe6b0">黎柱添</div>
+        <div class="cnt">2台</div>
+        <div class="st">东城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.58</div>
+        <div class="nm" style="color:#ffe6b0">刘道锋</div>
+        <div class="cnt">1台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.59</div>
+        <div class="nm" style="color:#ffe6b0">叶璨锋</div>
+        <div class="cnt">1台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.60</div>
+        <div class="nm" style="color:#ffe6b0">吴海艺</div>
+        <div class="cnt">1台</div>
+        <div class="st">大岭山镇店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.61</div>
+        <div class="nm" style="color:#ffe6b0">周　杰</div>
+        <div class="cnt">1台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.62</div>
+        <div class="nm" style="color:#ffe6b0">唐嘉楠</div>
+        <div class="cnt">1台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.63</div>
+        <div class="nm" style="color:#ffe6b0">寇阳铭</div>
+        <div class="cnt">1台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.64</div>
+        <div class="nm" style="color:#ffe6b0">徐　琦</div>
+        <div class="cnt">1台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.65</div>
+        <div class="nm" style="color:#ffe6b0">李文江</div>
+        <div class="cnt">1台</div>
+        <div class="st">大岭山镇店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.66</div>
+        <div class="nm" style="color:#ffe6b0">李　铭</div>
+        <div class="cnt">1台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.67</div>
+        <div class="nm" style="color:#ffe6b0">林万峰</div>
+        <div class="cnt">1台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.68</div>
+        <div class="nm" style="color:#ffe6b0">梁琼丹</div>
+        <div class="cnt">1台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.69</div>
+        <div class="nm" style="color:#ffe6b0">王培羽</div>
+        <div class="cnt">1台</div>
+        <div class="st">石排大道店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.70</div>
+        <div class="nm" style="color:#ffe6b0">石礼勇</div>
+        <div class="cnt">1台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.71</div>
+        <div class="nm" style="color:#ffe6b0">覃秋雨</div>
+        <div class="cnt">1台</div>
+        <div class="st">虎门车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.72</div>
+        <div class="nm" style="color:#ffe6b0">邱　鑫</div>
+        <div class="cnt">1台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.73</div>
+        <div class="nm" style="color:#ffe6b0">郑家栋</div>
+        <div class="cnt">1台</div>
+        <div class="st">厚街店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.74</div>
+        <div class="nm" style="color:#ffe6b0">郑珠珠</div>
+        <div class="cnt">1台</div>
+        <div class="st">大岭山镇店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.75</div>
+        <div class="nm" style="color:#ffe6b0">钟浩潮</div>
+        <div class="cnt">1台</div>
+        <div class="st">常朗路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.76</div>
+        <div class="nm" style="color:#ffe6b0">陈小秋</div>
+        <div class="cnt">1台</div>
+        <div class="st">企石店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.77</div>
+        <div class="nm" style="color:#ffe6b0">黄健培</div>
+        <div class="cnt">1台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.78</div>
+        <div class="nm" style="color:#ffe6b0">黄耿超</div>
+        <div class="cnt">1台</div>
+        <div class="st">寮步车城店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.79</div>
+        <div class="nm" style="color:#ffe6b0">龚　瑜</div>
+        <div class="cnt">1台</div>
+        <div class="st">莞太路店</div>
+      </div>
+      <div class="rk ">
+        <div class="medal" style="background:rgba(255,206,84,.16);color:#3a2200">NO.80</div>
+        <div class="nm" style="color:#ffe6b0">龚禹翔</div>
+        <div class="cnt">1台</div>
+        <div class="st">长安振安东路店</div>
+      </div>
+  </div>
+  <div class="foot">双十二整周累计销售 232 台 · 冠军 梁浩南 / 阮小平 11 台 · 亚军 钟炜彬 10 台</div>
+  <p class="tip">东莞区域 · 数据周期 2026-12-07 至 2026-12-13 · 整周收官</p>
+</div>
+</body></html>
